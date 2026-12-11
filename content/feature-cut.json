@@ -1,0 +1,55 @@
+{
+  "title": "Episode 2 - cards from data (feature cut)",
+  "fps": 24,
+  "featureCut": true,
+  "theme": {
+    "bg": "#0B0F14",
+    "fg": "#F2F5F7",
+    "accent": "#F97066",
+    "muted": "#8A97A6"
+  },
+  "cards": [
+    {
+      "type": "text",
+      "id": "disclosure",
+      "label": "DISCLOSURE",
+      "title": "On the record",
+      "lines": [
+        "The figures in this chapter come from a single 2024 audit of 412 deployments.",
+        "Where a number is an estimate, the source table says so in the footnote.",
+        "Nothing on screen is typed by hand: the card renders whatever the data row holds."
+      ],
+      "credit": "Source: internal audit, table 4.2 - January 2024",
+      "frames": 192,
+      "stripInFeatureCut": false
+    },
+    {
+      "type": "recap",
+      "id": "recap",
+      "title": "Previously",
+      "items": [
+        "A card is a function of props, not a slide in a timeline.",
+        "Text arrives as a string and renders exactly as supplied.",
+        "Duration comes from the data, so a cut never runs short."
+      ],
+      "frames": 120,
+      "stripInFeatureCut": true
+    },
+    {
+      "type": "lower-third",
+      "id": "source-lower-third",
+      "source": "Audit of deployments, table 4.2",
+      "detail": "2024 - n = 412",
+      "frames": 120,
+      "stripInFeatureCut": false
+    },
+    {
+      "type": "end-card",
+      "id": "end-card",
+      "headline": "Next episode",
+      "url": "example.com/season-2",
+      "frames": 96,
+      "stripInFeatureCut": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "remotion-json-cards",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Props-driven Remotion card system: JSON in, video out. Toggleable modules, typed schema, 4K renders.",
+  "license": "MIT",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Cards out/cards.mp4",
+    "render:feature": "remotion render src/index.ts Cards out/cards-feature.mp4 --props=content/feature-cut.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.539",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}
